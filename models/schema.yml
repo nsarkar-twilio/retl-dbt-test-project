@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: retl_test_users
+    description: Test model for the dbt model sync
+  - name: retl_test_users_view
+    description: Test model that refs retl_test_users

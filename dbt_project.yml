@@ -1,0 +1,5 @@
+name: retl_dbt_test
+version: '1.0'
+config-version: 2
+profile: default
+model-paths: [models]
